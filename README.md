@@ -1,66 +1,198 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+# 💰 DompetGua — Personal Expense Tracker
 
-## About Laravel
+**Aplikasi Pencatat Keuangan Pribadi Modern, Responsif, & Real-Time**
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+[![Laravel](https://img.shields.io/badge/Laravel-11.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.x-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
+[![Chart.js](https://img.shields.io/badge/Chart.js-4.x-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://www.chartjs.org)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![License: MIT](https://img.shields.io/badge/License-MIT-indigo.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+_Pantau arus kas pemasukan dan pengeluaran harianmu dengan antarmuka yang bersih, kalender interaktif, visualisasi grafik dinamis, serta ekspor laporan keuangan siap cetak._
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+</div>
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 📖 Tentang Proyek
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+**DompetGua** adalah aplikasi web _Personal Expense Tracker_ berbasis **Laravel** yang dirancang untuk membantu pengguna mencatat, mengelompokkan, dan menganalisis kondisi keuangan pribadi secara praktis. Aplikasi ini dilengkapi dengan dukungan penuh tampilan responsif (_Mobile-First_), tema **Dark Mode / Light Mode**, serta fitur **Akun Demo** satu klik bagi pengunjung yang ingin langsung mencoba tanpa mendaftar.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## ✨ Fitur Utama
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- 🔐 **Sistem Autentikasi & Akun Demo 1-Klik**
+    - Registrasi, login, pengelolaan profil, dan isolasi data pribadi per pengguna (_multi-user_).
+    - Tombol **"Masuk dengan Akun Demo"** di halaman login yang otomatis mengisi contoh transaksi awal agar pengunjung dapat langsung mengeksplorasi dashboard.
+- 📊 **Ringkasan Arus Kas Real-Time**
+    - Tiga kartu indikator utama: **Sisa Saldo** (dilengkapi status kesehatan arus kas), **Total Pemasukan**, dan **Total Pengeluaran**.
+- 💸 **Manajemen Transaksi Lengkap (CRUD)**
+    - Tambah pemasukan maupun pengeluaran dengan pilihan kategori otomatis yang menyesuaikan tipe transaksi.
+    - Edit transaksi melalui modal interaktif serta konfirmasi aman sebelum menghapus data.
+- 📈 **Visualisasi Data & Analitik (Chart.js)**
+    - **Doughnut Chart:** Menampilkan persentase dan nominal pengeluaran berdasarkan kategori.
+    - **Bar Chart:** Membandingkan total pemasukan dan pengeluaran secara berdampingan.
+    - Warna teks dan grid grafik otomatis menyesuaikan saat tema **Dark Mode** diaktifkan.
+- 📅 **Kalender Keuangan Interaktif**
+    - Navigasi bulanan dengan indikator titik hijau (pemasukan) dan merah (pengeluaran) pada setiap tanggal.
+    - Klik tanggal tertentu untuk melihat rincian transaksi harian serta tombol catat cepat (_prefill date_).
+- 🔍 **Pencarian & Filter Multi-Kriteria**
+    - Filter riwayat transaksi berdasarkan **Bulan**, **Kata Kunci Judul**, **Tipe Transaksi** (Masuk/Keluar), dan **Kategori**.
+- 📄 **Ekspor Laporan Keuangan (CSV, Excel, & PDF)**
+    - Unduh laporan transaksi yang sudah difilter ke dalam format `.csv`, `.xlsx` (Excel), maupun laporan `.pdf` yang dilengkapi kop dokumen, ringkasan saldo, dan grafik batang persentase kategori.
+- 🌓 **Desain Responsif & Dark Mode**
+    - Tampilan adaptif untuk layar HP (kartu ringkas & _accordion form_), Tablet, hingga Desktop (tabel proporsional), dilengkapi penyimpanan preferensi tema otomatis.
 
-### Premium Partners
+---
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+## 🛠️ Teknologi yang Digunakan
 
-## Contributing
+| Lapisan                     | Teknologi / Library                                                        |
+| :-------------------------- | :------------------------------------------------------------------------- |
+| **Backend Framework**       | Laravel (PHP 8.2+)                                                         |
+| **Database**                | MySQL / MariaDB / SQLite                                                   |
+| **Frontend & Styling**      | Blade Template, Tailwind CSS, Google Fonts (_Plus Jakarta Sans_ & _Inter_) |
+| **Interaktivitas & Grafik** | Vanilla JavaScript (ES6+), Chart.js, Lucide Icons                          |
+| **Ekspor Laporan**          | DomPDF (PDF Generator), Maatwebsite Excel / CSV Stream                     |
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+---
 
-## Code of Conduct
+## 📁 Struktur Direktori Utama
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+```text
+DompetGua/
+├── app/
+│   ├── Http/Controllers/
+│   │   ├── DashboardController.php          # Logika ringkasan, filter & data kalender
+│   │   ├── TransactionController.php        # Proses CRUD transaksi pengguna
+│   │   ├── TransactionExportController.php  # Ekspor laporan ke PDF & Excel
+│   │   └── Auth/DemoLoginController.php     # Autentikasi otomatis Akun Demo
+│   └── Models/
+│       └── Transaction.php                  # Relasi & skema data transaksi
+├── database/
+│   └── migrations/                          # Struktur tabel users & transactions
+├── public/
+│   └── js/
+│       ├── tailwind-setup.js                # Konfigurasi tema gelap/terang Tailwind
+│       ├── guest.js                         # Interaktivitas halaman Login & Register
+│       └── dashboard.js                     # Logika kalender, Chart.js, modal & responsivitas
+├── resources/
+│   └── views/
+│       ├── dashboard.blade.php              # Halaman utama dashboard pengguna
+│       ├── layouts/guest.blade.php          # Layout halaman autentikasi
+│       └── exports/                         # Template laporan PDF siap cetak
+└── routes/
+    └── web.php                              # Definisi rute web aplikasi
+```
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## ⚙️ Panduan Instalasi (Lokal)
 
-## License
+Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer kamu:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 1. Prasyarat
+
+Pastikan di komputer kamu sudah terpasang:
+
+- **PHP** >= 8.2
+- **Composer**
+- **MySQL / MariaDB** (atau gunakan SQLite)
+- **Git**
+
+### 2. Clone Repository
+
+```bash
+git clone https://github.com/khaliq86/DompetGua.git
+cd DompetGua
+```
+
+### 3. Instal Dependensi PHP
+
+```bash
+composer install
+```
+
+### 4. Konfigurasi Environment (`.env`)
+
+Salin file contoh `.env.example` menjadi `.env` dan buat _application key_:
+
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+Buka file `.env` dan sesuaikan pengaturan database kamu:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=dompetgua
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### 5. Migrasi Database
+
+Jalankan migrasi untuk membuat seluruh tabel yang dibutuhkan:
+
+```bash
+php artisan migrate
+```
+
+### 6. Jalankan Server Lokal
+
+```bash
+php artisan serve
+```
+
+Buka browser dan akses **`http://127.0.0.1:8000`**.
+
+---
+
+## 🚀 Tutorial Penggunaan Aplikasi
+
+### 1. Masuk ke Aplikasi
+
+- **Cara Cepat (Demo):** Pada halaman utama/login, klik tombol **"Masuk dengan Akun Demo"** untuk langsung masuk ke dashboard dengan data simulasi.
+- **Akun Pribadi:** Klik **Daftar / Register**, isi nama, email, dan kata sandi untuk mulai mencatat keuanganmu sendiri.
+
+### 2. Mencatat Transaksi Baru
+
+1. Pada panel **"Catat Transaksi Baru"** (di layar HP ketuk panel tersebut untuk membuka formulir), pilih tipe transaksi: **Pengeluaran** atau **Pemasukan**.
+2. Isi **Judul/Keterangan** (misalnya: _Makan Siang_ atau _Gaji Bulanan_).
+3. Masukkan **Nominal** dalam Rupiah.
+4. Pilih **Kategori** yang sesuai dan tentukan **Tanggal** transaksi.
+5. Klik **Simpan Transaksi**. Kartu saldo, grafik, kalender, dan riwayat akan langsung diperbarui.
+
+### 3. Menggunakan Kalender Interaktif
+
+- Lihat kalender bulanan untuk memantau tanggal mana saja yang memiliki aktivitas keuangan (ditandai titik **hijau** untuk pemasukan dan **merah** untuk pengeluaran).
+- Klik pada salah satu tanggal untuk melihat rincian transaksi khusus di hari tersebut pada panel sebelah kanan.
+- Klik tombol **"+ Catat"** di panel rincian harian untuk langsung mengisi formulir transaksi pada tanggal yang sedang dipilih.
+
+### 4. Mencari, Mengedit, & Menghapus Transaksi
+
+- Gunakan bilah **Filter** di bagian atas untuk menyaring data berdasarkan **Periode Bulan** (pojok kanan atas), **Pencarian Judul**, **Tipe**, atau **Kategori**.
+- Klik ikon **Pensil (Edit)** pada baris transaksi untuk mengubah nominal, kategori, atau tanggal, lalu klik **Simpan Perubahan**.
+- Klik ikon **Tempat Sampah (Hapus)** untuk menghapus transaksi yang tidak diinginkan.
+
+### 5. Mengunduh Laporan Keuangan
+
+- Klik tombol **Export** di bagian atas dashboard untuk mengunduh rekap transaksi sesuai filter yang sedang aktif dalam format **CSV**, **Excel**, maupun dokumen **PDF** formal.
+
+---
+
+## 🤝 Kontribusi
+
+Kontribusi, laporan _bug_, maupun saran pengembangan fitur baru sangat terbuka! Silakan buat _Issue_ atau ajukan _Pull Request_ pada repository ini.
+
+---
+
+<div align="center">
+  Dibuat dengan ❤️ menggunakan <strong>Laravel</strong> & <strong>Tailwind CSS</strong>
+</div>
